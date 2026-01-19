@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GenRun Id="impl_1" LaunchPart="xc7a35tcpg236-1" LaunchTime="1766382552">
+  <File Type="ROUTE-RQS-RPT" Name="route_report_qor_suggestions_0.rpt"/>
+  <File Type="POSTROUTE-PHYSOPT-RQS" Name="X_MAS_SUB_postroute_physopted.rqs"/>
+  <File Type="ROUTE-RQS" Name="X_MAS_SUB_routed.rqs"/>
+  <File Type="RBD_FILE" Name="X_MAS_SUB.rbd"/>
+  <File Type="NPI_FILE" Name="X_MAS_SUB.npi"/>
+  <File Type="RNPI_FILE" Name="X_MAS_SUB.rnpi"/>
+  <File Type="CFI_FILE" Name="X_MAS_SUB.cfi"/>
+  <File Type="RCFI_FILE" Name="X_MAS_SUB.rcfi"/>
+  <File Type="PL-PDI-FILE" Name="X_MAS_SUB_pld.pdi"/>
+  <File Type="BOOT-PDI-FILE" Name="X_MAS_SUB_boot.pdi"/>
+  <File Type="POSTROUTE-PHYSOPT-BLACKBOX-DCP" Name="X_MAS_SUB_postroute_physopt_bb.dcp"/>
+  <File Type="POSTROUTE-PHYSOPT-DCP" Name="X_MAS_SUB_postroute_physopt.dcp"/>
+  <File Type="PHYSOPT-DCP" Name="X_MAS_SUB_physopt.dcp"/>
+  <File Type="POSTPLACE-PWROPT-DCP" Name="X_MAS_SUB_postplace_pwropt.dcp"/>
+  <File Type="PWROPT-DCP" Name="X_MAS_SUB_pwropt.dcp"/>
+  <File Type="PLACE-DCP" Name="X_MAS_SUB_placed.dcp"/>
+  <File Type="OPT-DCP" Name="X_MAS_SUB_opt.dcp"/>
+  <File Type="ROUTE-TIMING-PB" Name="X_MAS_SUB_timing_summary_routed.pb"/>
+  <File Type="ROUTE-BLACKBOX-DCP" Name="X_MAS_SUB_routed_bb.dcp"/>
+  <File Type="ROUTE-ERROR-DCP" Name="X_MAS_SUB_routed_error.dcp"/>
+  <File Type="ROUTE-DCP" Name="X_MAS_SUB_routed.dcp"/>
+  <File Type="PLACE-PRE-SIMILARITY" Name="X_MAS_SUB_incremental_reuse_pre_placed.rpt"/>
+  <File Type="OPT-HWDEF" Name="X_MAS_SUB.hwdef"/>
+  <File Type="WBT-USG" Name="usage_statistics_webtalk.html"/>
+  <File Type="BITSTR-LTX" Name="debug_nets.ltx"/>
+  <File Type="BITSTR-LTX" Name="X_MAS_SUB.ltx"/>
+  <File Type="BITSTR-SYSDEF" Name="X_MAS_SUB.sysdef"/>
+  <File Type="BITSTR-MMI" Name="X_MAS_SUB.mmi"/>
+  <File Type="BITSTR-BMM" Name="X_MAS_SUB_bd.bmm"/>
+  <File Type="BITSTR-NKY" Name="X_MAS_SUB.nky"/>
+  <File Type="BITSTR-RBT" Name="X_MAS_SUB.rbt"/>
+  <File Type="POSTROUTE-PHYSOPT-RQS-RPT" Name="postroute_physopt_report_qor_suggestions_0.rpt"/>
+  <File Type="BG-BIT" Name="X_MAS_SUB.bit"/>
+  <File Type="PDI-FILE" Name="X_MAS_SUB.pdi"/>
+  <File Type="RDI-RDI" Name="X_MAS_SUB.vdi"/>
+  <File Type="ROUTE-TIMINGSUMMARY" Name="X_MAS_SUB_timing_summary_routed.rpt"/>
+  <File Type="BG-BIN" Name="X_MAS_SUB.bin"/>
+  <File Type="PLACE-IO" Name="X_MAS_SUB_io_placed.rpt"/>
+  <File Type="OPT-DRC" Name="X_MAS_SUB_drc_opted.rpt"/>
+  <File Type="PLACE-CTRL" Name="X_MAS_SUB_control_sets_placed.rpt"/>
+  <File Type="ROUTE-METHODOLOGY-DRC" Name="X_MAS_SUB_methodology_drc_routed.rpt"/>
+  <File Type="PLACE-UTIL-PB" Name="X_MAS_SUB_utilization_placed.pb"/>
+  <File Type="ROUTE-TIMING-RPX" Name="X_MAS_SUB_timing_summary_routed.rpx"/>
+  <File Type="REPORTS-TCL" Name="X_MAS_SUB_reports.tcl"/>
+  <File Type="PA-TCL" Name="X_MAS_SUB.tcl"/>
+  <File Type="ROUTE-METHODOLOGY-DRC-PB" Name="X_MAS_SUB_methodology_drc_routed.pb"/>
+  <File Type="BG-BGN" Name="X_MAS_SUB.bgn"/>
+  <File Type="PLACE-UTIL" Name="X_MAS_SUB_utilization_placed.rpt"/>
+  <File Type="ROUTE-STATUS" Name="X_MAS_SUB_route_status.rpt"/>
+  <File Type="ROUTE-STATUS-PB" Name="X_MAS_SUB_route_status.pb"/>
+  <File Type="BG-DRC" Name="X_MAS_SUB.drc"/>
+  <File Type="ROUTE-PWR" Name="X_MAS_SUB_power_routed.rpt"/>
+  <File Type="ROUTE-PWR-RPX" Name="X_MAS_SUB_power_routed.rpx"/>
+  <File Type="ROUTE-PWR-SUM" Name="X_MAS_SUB_power_summary_routed.pb"/>
+  <File Type="ROUTE-DRC" Name="X_MAS_SUB_drc_routed.rpt"/>
+  <File Type="ROUTE-METHODOLOGY-DRC-RPX" Name="X_MAS_SUB_methodology_drc_routed.rpx"/>
+  <File Type="ROUTE-DRC-RPX" Name="X_MAS_SUB_drc_routed.rpx"/>
+  <File Type="ROUTE-DRC-PB" Name="X_MAS_SUB_drc_routed.pb"/>
+  <File Type="ROUTE-SIMILARITY" Name="X_MAS_SUB_incremental_reuse_routed.rpt"/>
+  <File Type="ROUTE-CLK" Name="X_MAS_SUB_clock_utilization_routed.rpt"/>
+  <File Type="ROUTE-BUS-SKEW" Name="X_MAS_SUB_bus_skew_routed.rpt"/>
+  <File Type="ROUTE-BUS-SKEW-RPX" Name="X_MAS_SUB_bus_skew_routed.rpx"/>
+  <File Type="ROUTE-BUS-SKEW-PB" Name="X_MAS_SUB_bus_skew_routed.pb"/>
+  <File Type="BITSTR-MSK" Name="X_MAS_SUB.msk"/>
+  <File Type="POSTROUTE-PHYSOPT-TIMING" Name="X_MAS_SUB_timing_summary_postroute_physopted.rpt"/>
+  <File Type="POSTROUTE-PHYSOPT-TIMING-RPX" Name="X_MAS_SUB_timing_summary_postroute_physopted.rpx"/>
+  <File Type="POSTROUTE-PHYSOPT-TIMING-PB" Name="X_MAS_SUB_timing_summary_postroute_physopted.pb"/>
+  <File Type="POSTROUTE-PHYSOPT-BUS-SKEW" Name="X_MAS_SUB_bus_skew_postroute_physopted.rpt"/>
+  <File Type="POSTROUTE-PHYSOPT-BUS-SKEW-RPX" Name="X_MAS_SUB_bus_skew_postroute_physopted.rpx"/>
+  <File Type="POSTROUTE-PHYSOPT-BUS-SKEW-PB" Name="X_MAS_SUB_bus_skew_postroute_physopted.pb"/>
+  <FileSet Name="sources" Type="DesignSrcs" RelSrcDir="$PSRCDIR/sources_1" RelGenDir="$PGENDIR/sources_1">
+    <Filter Type="Srcs"/>
+    <File Path="$PSRCDIR/sources_1/new/x_mas_sub_module.v">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/new/x_mas_sub_top.v">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <Config>
+      <Option Name="DesignMode" Val="RTL"/>
+      <Option Name="TopModule" Val="X_MAS_SUB"/>
+    </Config>
+  </FileSet>
+  <FileSet Name="constrs_in" Type="Constrs" RelSrcDir="$PSRCDIR/constrs_1" RelGenDir="$PGENDIR/constrs_1">
+    <Filter Type="Constrs"/>
+    <File Path="$PSRCDIR/constrs_1/imports/Downloads/Basys-3-Master.xdc">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../../../../home/user4/Downloads/Basys-3-Master.xdc"/>
+        <Attr Name="ImportTime" Val="1764743827"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+      </FileInfo>
+    </File>
+    <Config>
+      <Option Name="ConstrsType" Val="XDC"/>
+    </Config>
+  </FileSet>
+  <FileSet Name="utils" Type="Utils" RelSrcDir="$PSRCDIR/utils_1" RelGenDir="$PGENDIR/utils_1">
+    <Filter Type="Utils"/>
+    <File Path="$PSRCDIR/utils_1/imports/synth_1/x_mas_sub_top.dcp">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedInSteps" Val="synth_1"/>
+        <Attr Name="AutoDcp" Val="1"/>
+      </FileInfo>
+    </File>
+    <Config>
+      <Option Name="TopAutoSet" Val="TRUE"/>
+    </Config>
+  </FileSet>
+  <Strategy Version="1" Minor="2">
+    <StratHandle Name="Vivado Implementation Defaults" Flow="Vivado Implementation 2024"/>
+    <Step Id="init_design"/>
+    <Step Id="opt_design"/>
+    <Step Id="power_opt_design"/>
+    <Step Id="place_design"/>
+    <Step Id="post_place_power_opt_design"/>
+    <Step Id="phys_opt_design"/>
+    <Step Id="route_design"/>
+    <Step Id="post_route_phys_opt_design"/>
+    <Step Id="write_bitstream">
+      <Option Id="BinFile">1</Option>
+    </Step>
+  </Strategy>
+</GenRun>
